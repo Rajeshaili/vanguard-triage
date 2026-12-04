@@ -1,0 +1,14 @@
+feature_group,mean_absolute_shap
+Hospital identity (all hospitals),9.948943138122559
+numeric__occ_pct,2.2213022708892822
+numeric__present,0.517105221748352
+numeric__hour,0.2935270369052887
+numeric__civ_occ,0.25615766644477844
+numeric__civ_fonct,0.20130787789821625
+numeric__p24h,0.2006726711988449
+numeric__dms_civ_min,0.1807323843240738
+numeric__waiting,0.17650790512561798
+numeric__day_of_week,0.1343294382095337
+numeric__dms_amb_min,0.09671428799629211
+numeric__p48h,0.06720945984125137
+numeric__is_weekend,0.00930873490869999
